@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic Batch Annotation"
+  short_description: "Calibrate semantics, batch-label data, and audit quality."
+  default_prompt: "Prepare a calibrated semantic annotation run, tighten the rubric through reviewed mini-batches, then batch-label the dataset and produce merged audit artifacts."
